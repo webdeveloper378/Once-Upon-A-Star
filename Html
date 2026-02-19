@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lock it in</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1><i class="fas fa-heart"></i> Wish Upon A Star Matches</h1>
+      </header>
+
+      <main>
+        <!-- Profile Search Section -->
+        <section class="card search-section">
+          <h2><i class="fas fa-search"></i> Profile Search</h2>
+          <p>Simulating a database query for user profiles.</p>
+          <div class="search-bar">
+            <input type="text" placeholder="Search by name, e.g., 'Alex'" />
+            <button type="button">Search</button>
+          </div>
+          <div class="search-results">
+            <!-- Dummy Profile 1 -->
+            <div class="profile-card">
+              <img
+                src="https://i.pravatar.cc/150?img=47"
+                alt="Profile picture of Alex"
+              />
+              <div class="profile-info">
+                <h3>Alex, 28</h3>
+                <p><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+              </div>
+            </div>
+            <!-- Dummy Profile 2 -->
+            <div class="profile-card">
+              <img
+                src="https://i.pravatar.cc/150?img=32"
+                alt="Profile picture of Jamie"
+              />
+              <div class="profile-info">
+                <h3>Jamie, 31</h3>
+                <p><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+              </div>
+            </div>
+            <!-- Dummy Profile 3 -->
+            <div class="profile-card">
+              <img
+                src="https://i.pravatar.cc/150?img=11"
+                alt="Profile picture of Sam"
+              />
+              <div class="profile-info">
+                <h3>Sam, 25</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Chicago, IL</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Matchmaking Preferences Section -->
+        <section class="card preferences-section">
+          <h2><i class="fas fa-sliders-h"></i> Matchmaking Preferences</h2>
+          <p>Set your preferences for a perfect match.</p>
+          <form
+            class="preferences-form"
+            onsubmit="
+              event.preventDefault();
+              alert('Preferences Saved!');
+            "
+          >
+            <!-- Height -->
+            <div class="form-group">
+              <label for="min-height">Height</label>
+              <div class="range-inputs">
+                <input
+                  type="text"
+                  id="min-height"
+                  placeholder="Min: 5'0&quot;"
+                />
+                <span>-</span>
+                <input
+                  type="text"
+                  id="max-height"
+                  placeholder="Max: 6'5&quot;"
+                />
+              </div>
+            </div>
+
+            <!-- Weight -->
+            <div class="form-group">
+              <label for="min-weight">Weight (lbs)</label>
+              <div class="range-inputs">
+                <input type="number" id="min-weight" placeholder="Min: 100" />
+                <span>-</span>
+                <input type="number" id="max-weight" placeholder="Max: 200" />
+              </div>
+            </div>
+
+            <!-- Appearance -->
+            <div class="form-group">
+              <label for="appearance">Appearance</label>
+              <select id="appearance" name="appearance">
+                <option value="" disabled selected>Choose an option</option>
+                <option value="athletic">Athletic</option>
+                <option value="slim">Slim</option>
+                <option value="average">Average</option>
+                <option value="curvy">Curvy</option>
+                <option value="a-little-extra">A Little Extra</option>
+              </select>
+            </div>
+
+            <!-- Ethnicity -->
+            <div class="form-group">
+              <label for="ethnicity">Ethnicity</label>
+              <select id="ethnicity" name="ethnicity" multiple size="4">
+                <option value="asian">Asian</option>
+                <option value="black">Black / African Descent</option>
+                <option value="hispanic">Hispanic / Latino</option>
+                <option value="middle-eastern">Middle Eastern</option>
+                <option value="native-american">Native American</option>
+                <option value="pacific-islander">Pacific Islander</option>
+                <option value="white">White / Caucasian</option>
+                <option value="other">Other / Mixed</option>
+              </select>
+              <small>Hold Ctrl/Cmd to select multiple.</small>
+            </div>
+
+            <!-- Sex Appeal -->
+            <div class="form-group">
+              <label>Sex Appeal (Minimum Rating)</label>
+              <div class="star-rating">
+                <input
+                  type="radio"
+                  id="star5"
+                  name="sex-appeal"
+                  value="5"
+                /><label for="star5" title="5 stars"></label>
+                <input
+                  type="radio"
+                  id="star4"
+                  name="sex-appeal"
+                  value="4"
+                /><label for="star4" title="4 stars"></label>
+                <input
+                  type="radio"
+                  id="star3"
+                  name="sex-appeal"
+                  value="3"
+                /><label for="star3" title="3 stars"></label>
+                <input
+                  type="radio"
+                  id="star2"
+                  name="sex-appeal"
+                  value="2"
+                /><label for="star2" title="2 stars"></label>
+                <input
+                  type="radio"
+                  id="star1"
+                  name="sex-appeal"
+                  value="1"
+                /><label for="star1" title="1 star"></label>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Save Preferences</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
